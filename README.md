@@ -1,43 +1,85 @@
 # Hi, I'm Prafull Kherde 👋
 
-**UI Solution Architect · Angular Platforms · Design Systems · Credit Risk Technology**
+**UI Solution Architect · Angular Platforms · Design Systems · AI Automation**
 
-I design and scale frontend platforms that help large engineering organizations build consistent, accessible, observable products. I bring **18+ years of software engineering experience**, including **8+ years owning a centralized Angular platform and design system** for a global Credit Risk organization.
+I design platforms, workflows, and developer experiences that make complex engineering work repeatable. My professional background is **18+ years in software engineering**, including **8+ years owning a centralized Angular platform and design system** for a global Credit Risk organization.
+
+In my public work, I explore the same principles through **AI-assisted automation, agent workflows, rented-GPU model experiments, social publishing pipelines, dashboards, and architecture-first documentation**.
 
 📍 Pune, India · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
 
-## What I specialize in
+## What I build
 
-- **Frontend architecture:** Angular, TypeScript, RxJS, SPA and iframe-based micro-frontends
-- **Platform engineering:** npm component libraries, API design, semantic versioning, release pipelines and deprecation strategy
-- **Design systems:** reusable components, theming, accessibility and WCAG 2.1 practices
-- **Technical governance:** UI FR/NFRs, approved technology matrices, contribution models and architecture reviews
-- **Developer experience:** documentation-first enablement, AI-assisted knowledge retrieval, onboarding and community building
-- **Production engineering:** correlation IDs, centralized error handling, incident automation, CI quality gates and performance budgets
+### Frontend platforms and architecture
 
-## Selected impact
+- Angular and TypeScript examples, reusable component blueprints, and architecture-first requirements
+- Design-system thinking: component boundaries, API contracts, failure modes, verification matrices, and contribution rules
+- Reusable documentation and learning artifacts rather than isolated code snippets
 
-- Owned a shared Angular platform with **200+ components** serving **40+ applications** and **250 UI developers**.
-- Led Angular and Node.js upgrade programs across 40+ applications, centralizing migration fixes and reducing repeated team blockers.
-- Built cross-application observability components for runtime error capture, automated incident creation and end-to-end request tracing.
-- Established documentation and community practices that reduced new-team onboarding from **2 weeks to 3 days**.
-- Led the UI workstream for migration of 40+ applications to the Autobahn platform.
+Proof: [login-comp](https://github.com/prafullkherde/login-comp), [angular-example](https://github.com/prafullkherde/angular-example), [code-examples](https://github.com/prafullkherde/code-examples)
 
-## Featured work
+### AI automation and agent workflows
 
-| Repository | What it demonstrates |
+- Scheduled GitHub Actions that fetch, analyze, classify, test, publish, and persist state
+- Multi-agent stock-debate workflow with separate Executor, Critic, and Senior BA roles, prediction verification, and offline regression tests
+- Repository trend discovery with lifecycle classification, health data, email notifications, and a static dashboard
+- AI-assisted learning examples covering tool calling, retrieval patterns, MCP clients, and reinforcement learning
+
+Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker), [code examples](https://github.com/prafullkherde/code-examples)
+
+### Rented-GPU model deployment and testing
+
+- Automated Vast.ai lifecycle: search offers, rent a suitable GPU, bootstrap the environment, deploy Wan2GP/LTX-2 workflows, run image/video test suites, collect artifacts and telemetry, then destroy the instance
+- Model experiments documented around **LTX-2 19B Distilled**, including VRAM constraints, model downloads, preflight checks, smoke/standard/lab suites, render metrics, thumbnails, logs, and cost/host history
+- Explicit separation between a validated proof of concept and production serving; the public docs record what was tested, what was verified, and what remains unverified
+
+Proof: [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [LTX-2 POC](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/social-media-automation/model-deployment/LTX-2--19B-Video-Generation-POC.md), [GPU lifecycle workflow](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/.github/workflows/Vast-ai-GPU-life-cycle-control.yml)
+
+### Social publishing and media automation
+
+- Scheduled Instagram carousel pipeline: generate text, render PNG slides, commit public assets, and publish through the Instagram API
+- Manual image-provider comparisons and separate LTX-2 media experiments, with secrets kept in GitHub Actions configuration
+- Operational documentation that states the active schedule, disabled paths, required secrets, and known limitations
+
+Proof: [carousel pipeline documentation](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/social-media-automation/Carousel-pipeline.md), [carousel workflow](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/.github/workflows/carousel-pipeline.yml)
+
+## Selected public-project outcomes
+
+- **14 public repositories** spanning Python, Java, JavaScript/TypeScript, HTML/CSS, Shell, Docker, dashboards, and documentation.
+- **10 scheduled or manually dispatched workflows** in the main automation workbench, including daily digests, stock analysis, repository tracking, carousel publishing, image API tests, and GPU lifecycle/model workflows.
+- A disposable-GPU operating model that preserves render results, logs, metrics, and spend history before cleanup.
+- Persistent Git-based audit trails for workflow state, trend snapshots, ticker verification, generated assets, and run health.
+- Deterministic regression tests for stock prediction verification and repository-tracker behavior, alongside explicit documentation of areas that still need broader coverage.
+- A containerized Spring Boot + React + PostgreSQL Todo application with JWT authentication, Docker Compose, API documentation, and backend/frontend test commands.
+
+## Featured repositories
+
+| Repository | Demonstrated capability |
 | --- | --- |
-| [**ai-news-feed-git-hub-action**](https://github.com/prafullkherde/ai-news-feed-git-hub-action) | Scheduled AI-assisted automations, GitHub Actions, dashboards and operational documentation |
-| [**git-popular-repo-tracker**](https://github.com/prafullkherde/git-popular-repo-tracker) | Repository trend tracking, static dashboards, testing and workflow design |
-| [**code-examples**](https://github.com/prafullkherde/code-examples) | Small, documented and tested examples across Java, Python, Go and AI application patterns |
-| [**login-comp**](https://github.com/prafullkherde/login-comp) | Architecture-first component design: requirements, contracts, failure modes and verification |
+| [**ai-news-feed-git-hub-action**](https://github.com/prafullkherde/ai-news-feed-git-hub-action) | Multi-workflow automation workbench: AI/news, multi-agent stock debate, Instagram publishing, dashboards, image APIs, and GPU/model experiments |
+| [**gpu-deploy-run**](https://github.com/prafullkherde/gpu-deploy-run) | Vast.ai GPU lifecycle automation, Wan2GP/LTX-2 deployment, render suites, telemetry, artifact collection, and cleanup |
+| [**git-popular-repo-tracker**](https://github.com/prafullkherde/git-popular-repo-tracker) | GitHub trend tracking, lifecycle classification, tests, Actions, and a static dashboard |
+| [**code-examples**](https://github.com/prafullkherde/code-examples) | Small documented examples across Java, Python, Go, AI application patterns, MCP, retrieval, and reinforcement learning |
+| [**login-comp**](https://github.com/prafullkherde/login-comp) | Architecture-first component blueprint: scope, BDD, boundaries, contracts, failure modes, and verification |
+| [**claude-workspace**](https://github.com/prafullkherde/claude-workspace) | Reusable AI learning prompts, generated artifacts, and a Dockerized Spring Boot/React/PostgreSQL application |
 
-## Technical toolkit
+## Technical toolkit — public repository evidence
 
-**Angular · TypeScript · JavaScript · RxJS · PrimeNG · ag-Grid · HTML/CSS/SASS · Java · Spring Boot · REST · Docker · Kubernetes · OpenShift · nginx · GitHub Actions · Jenkins · Jest · Karma · ESLint · SonarQube · Splunk**
+| Area | Demonstrated in public work |
+| --- | --- |
+| **Languages** | Python, Java, JavaScript, TypeScript, Go, Shell, HTML, CSS, SCSS |
+| **AI and agents** | Groq model workflows, multi-agent debate, tool calling, MCP clients, retrieval patterns, image API experiments |
+| **Model deployment** | Vast.ai, NVIDIA GPU checks, CUDA/PyTorch-oriented setup, Wan2GP, LTX-2 19B, Hugging Face model downloads, render/test suites |
+| **Automation** | GitHub Actions, scheduled/manual workflows, state commits, artifacts, notifications, secret-based integrations |
+| **Media and publishing** | Pillow/PNG composition, Instagram Graph API publishing flow, carousel queue/state, static public assets |
+| **Backend and full stack** | Spring Boot, Java, REST, JWT, JPA/Hibernate, PostgreSQL, React, Vite, Tailwind, Docker Compose, nginx |
+| **Quality and operations** | unittest, pytest-style layouts, Jest/Karma references, health JSON, workflow summaries, logs, metrics, dashboards, failure analysis |
+| **Architecture and documentation** | ADR-style thinking, BDD, API contracts, runbooks, model/deployment POCs, READMEs, Markdown design records |
+
+This table describes **public repository evidence**. It complements—not replaces—the professional experience and enterprise technologies listed in my resume, including Angular platform ownership, design systems, WCAG 2.1, PrimeNG, ag-Grid, OpenShift, Kubernetes, Jenkins, SonarQube, Splunk, and enterprise governance.
 
 ## How I work
 
-I prefer reusable platforms over repeated local solutions, explicit architecture decisions over tribal knowledge, and measurable guardrails over late-stage surprises. My current public projects explore AI-assisted development workflows, automation, developer education and practical software architecture.
+I prefer reusable platforms over repeated local solutions, explicit architecture decisions over tribal knowledge, and measurable guardrails over late-stage surprises. I also document limitations: a model POC is not production serving, a live-provider test is not a deterministic unit test, and an LLM-generated forecast is not a validated trading strategy.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prafull-kherde)
