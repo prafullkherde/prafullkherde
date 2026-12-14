@@ -4,7 +4,7 @@
 
 I design platforms, workflows, and developer experiences that make complex engineering work repeatable. My professional background is **18+ years in software engineering**, including **8+ years owning a centralized Angular platform and design system** for a global Credit Risk organization.
 
-In my public work, I explore the same principles through **AI-assisted automation, agent workflows, rented-GPU model experiments, social publishing pipelines, dashboards, and architecture-first documentation**.
+In my public work, I explore the same principles through **AI-assisted automation, agent workflows, rented-GPU model, social publishing pipelines, dashboards, and architecture-first documentation**.
 
 📍 Pune, India · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
 
