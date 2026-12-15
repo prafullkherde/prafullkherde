@@ -66,16 +66,7 @@ Proof: [carousel pipeline documentation](https://github.com/prafullkherde/ai-new
 ## GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prafullkherde&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.demolab.com/?user=prafullkherde&theme=default" alt="GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prafullkherde&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prafullkherde&layout=compact&theme=default&langs_count=8" alt="Top Languages"/>
+  <img src="./assets/contributions.svg" alt="Prafull Kherde's GitHub contribution graph" width="100%"/>
 </p>
 
 ---
