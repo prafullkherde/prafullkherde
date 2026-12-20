@@ -1,136 +1,79 @@
 # Hi, I'm Prafull Kherde 👋
 
-**UI Solution Architect · Angular Platforms · Design Systems · AI Automation**
+**Systems Engineer · AI-Enabled Automation · UI Platforms · Technical Educator**
 
-I design platforms, workflows, and developer experiences that make complex engineering work repeatable. My professional background is **16+ years in software engineering**, including **8+ years owning a centralized Angular platform and design system** for a global Credit Risk organization.
+I turn everyday engineering pain into **repeatable platforms, documented systems, and automated delivery pipelines**.
 
-In my public work, I explore the same principles through **AI-assisted automation, agent workflows, rented-GPU model, social publishing pipelines, dashboards, and architecture-first documentation**.
+My core is the **UI layer**: platform architecture, design systems, frontend boundaries, accessibility, and developer experience. I am intentionally language-agnostic beyond that layer. With AI accelerating implementation across every stack, I focus on the harder and more durable work: **understanding the problem, choosing the right boundary, verifying the result, and making the solution repeatable**.
+
+> **AI can generate code. I build the systems, guardrails, tests, and explanations that make generated solutions trustworthy.**
 
 📍 Pune, India · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
 
 ## What I build
 
-### Frontend platforms and architecture
+### AI-enabled systems and automation
 
-- Angular and TypeScript examples, reusable component blueprints, and architecture-first requirements
-- Design-system thinking: component boundaries, API contracts, failure modes, verification matrices, and contribution rules
-- Reusable documentation and learning artifacts rather than isolated code snippets
+- Workflows that fetch, analyze, classify, test, publish, and persist state
+- Agent workflows with explicit roles, evaluation, regression tests, and failure visibility
+- Disposable infrastructure for model deployment, experiments, telemetry, and cleanup
+- GitHub Actions that turn manual engineering work into observable, repeatable pipelines
 
-Proof: [login-comp](https://github.com/prafullkherde/login-comp), [angular-example](https://github.com/prafullkherde/angular-example), [code-examples](https://github.com/prafullkherde/code-examples)
+Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker)
 
-### AI automation and agent workflows
+### UI platforms and design systems
 
-- Scheduled GitHub Actions that fetch, analyze, classify, test, publish, and persist state
-- Multi-agent stock-debate workflow with separate Executor, Critic, and Senior BA roles, prediction verification, and offline regression tests
-- Repository trend discovery with lifecycle classification, health data, email notifications, and a static dashboard
-- AI-assisted learning examples covering tool calling, retrieval patterns, MCP clients, and reinforcement learning
+- Reusable UI platforms, component boundaries, API contracts, and design-system governance
+- Architecture-first requirements: scope, BDD behaviors, failure modes, and verification matrices
+- Angular, TypeScript, React, accessibility, and frontend developer experience
 
-Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker), [code examples](https://github.com/prafullkherde/code-examples)
+Proof: [login component blueprint](https://github.com/prafullkherde/login-comp), [Angular examples](https://github.com/prafullkherde/angular-example), [code examples](https://github.com/prafullkherde/code-examples)
 
-### Rented-GPU model deployment and testing
+### Verification and operational clarity
 
-- Automated Vast.ai lifecycle: search offers, rent a suitable GPU, bootstrap the environment, deploy Wan2GP/LTX-2 workflows, run image/video test suites, collect artifacts and telemetry, then destroy the instance
-- Model experiments documented around **LTX-2 19B Distilled**, including VRAM constraints, model downloads, preflight checks, smoke/standard/lab suites, render metrics, thumbnails, logs, and cost/host history
-- Explicit separation between a validated proof of concept and production serving; the public docs record what was tested, what was verified, and what remains unverified
+- Testable workflows with deterministic regression checks and explicit limitations
+- Audit trails for state, artifacts, costs, logs, and run health
+- Documentation that separates verified behavior, assumptions, experiments, and open questions
 
-Proof: [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [LTX-2 POC](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/social-media-automation/model-deployment/LTX-2--19B-Video-Generation-POC.md), [GPU lifecycle workflow](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/.github/workflows/Vast-ai-GPU-life-cycle-control.yml)
+## Selected public work
 
-### Social publishing and media automation
-
-- Scheduled Instagram carousel pipeline: generate text, render PNG slides, commit public assets, and publish through the Instagram API
-- Manual image-provider comparisons and separate LTX-2 media experiments, with secrets kept in GitHub Actions configuration
-- Operational documentation that states the active schedule, disabled paths, required secrets, and known limitations
-
-Proof: [carousel pipeline documentation](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/social-media-automation/Carousel-pipeline.md), [carousel workflow](https://github.com/prafullkherde/ai-news-feed-git-hub-action/blob/main/.github/workflows/carousel-pipeline.yml)
-
-## Selected public-project outcomes
-
-- **14 public repositories** spanning Python, Java, JavaScript/TypeScript, HTML/CSS, Shell, Docker, dashboards, and documentation.
-- **10 scheduled or manually dispatched workflows** in the main automation workbench, including daily digests, stock analysis, repository tracking, carousel publishing, image API tests, and GPU lifecycle/model workflows.
-- A disposable-GPU operating model that preserves render results, logs, metrics, and spend history before cleanup.
-- Persistent Git-based audit trails for workflow state, trend snapshots, ticker verification, generated assets, and run health.
-- Deterministic regression tests for stock prediction verification and repository-tracker behavior, alongside explicit documentation of areas that still need broader coverage.
-- A containerized Spring Boot + React + PostgreSQL Todo application with JWT authentication, Docker Compose, API documentation, and backend/frontend test commands.
-
-## Featured repositories
-
-| Repository | Demonstrated capability |
+| Project | What it demonstrates |
 | --- | --- |
-| [**ai-news-feed-git-hub-action**](https://github.com/prafullkherde/ai-news-feed-git-hub-action) | Multi-workflow automation workbench: AI/news, multi-agent stock debate, Instagram publishing, dashboards, image APIs, and GPU/model experiments |
-| [**gpu-deploy-run**](https://github.com/prafullkherde/gpu-deploy-run) | Vast.ai GPU lifecycle automation, Wan2GP/LTX-2 deployment, render suites, telemetry, artifact collection, and cleanup |
-| [**git-popular-repo-tracker**](https://github.com/prafullkherde/git-popular-repo-tracker) | GitHub trend tracking, lifecycle classification, tests, Actions, and a static dashboard |
-| [**code-examples**](https://github.com/prafullkherde/code-examples) | Small documented examples across Java, Python, Go, AI application patterns, MCP, retrieval, and reinforcement learning |
-| [**login-comp**](https://github.com/prafullkherde/login-comp) | Architecture-first component blueprint: scope, BDD, boundaries, contracts, failure modes, and verification |
-| [**claude-workspace**](https://github.com/prafullkherde/claude-workspace) | Reusable AI learning prompts, generated artifacts, and a Dockerized Spring Boot/React/PostgreSQL application |
+| [**ai-news-feed-git-hub-action**](https://github.com/prafullkherde/ai-news-feed-git-hub-action) | A multi-workflow automation workbench for AI/news, agent analysis, publishing, dashboards, and model experiments |
+| [**gpu-deploy-run**](https://github.com/prafullkherde/gpu-deploy-run) | Disposable GPU lifecycle automation with preflight checks, render suites, telemetry, cost history, and cleanup |
+| [**git-popular-repo-tracker**](https://github.com/prafullkherde/git-popular-repo-tracker) | Repository discovery, lifecycle classification, trend snapshots, tests, and a static dashboard |
+| [**login-comp**](https://github.com/prafullkherde/login-comp) | A reusable UI component designed from vision and BDD through contracts and verification |
+| [**code-examples**](https://github.com/prafullkherde/code-examples) | Small, documented, tested lessons for UI, Java, Python, AI application patterns, and developer concepts |
 
-## GitHub Contributions
+## What I am exploring now
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prafullkherde&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.demolab.com/?user=prafullkherde&theme=default" alt="GitHub Streak" height="165"/>
-</p>
+- How AI changes software design, verification, and developer workflows
+- Practical agent systems with evaluation instead of demo-only behavior
+- Turning recurring engineering pain into small, observable automations
+- Explaining difficult technical concepts so teams can use them confidently
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prafullkherde&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" width="100%"/>
-</p>
+## Teaching and knowledge sharing
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prafullkherde&layout=compact&theme=default&langs_count=8" alt="Top Languages"/>
-</p>
+I am building a public learning trail through:
 
----
+- Short technical explainers and architecture notes
+- Runnable examples with tests and source context
+- Video lessons for system thinking, AI workflows, UI architecture, and verification
 
-## Tech Stack
-
-### Languages and Frontend
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CF649A?style=flat&logo=sass&logoColor=white)
-
-### AI, Data and Model Deployment
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-
-### Backend, Automation and Infrastructure
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)
-
----
-
-## Technical toolkit — public repository evidence
-
-| Area | Demonstrated in public work |
-| --- | --- |
-| **Languages** | Python, Java, JavaScript, TypeScript, Go, Shell, HTML, CSS, SCSS |
-| **AI and agents** | Groq model workflows, multi-agent debate, tool calling, MCP clients, retrieval patterns, image API experiments |
-| **Model deployment** | Vast.ai, NVIDIA GPU checks, CUDA/PyTorch-oriented setup, Wan2GP, LTX-2 19B, Hugging Face model downloads, render/test suites |
-| **Automation** | GitHub Actions, scheduled/manual workflows, state commits, artifacts, notifications, secret-based integrations |
-| **Media and publishing** | Pillow/PNG composition, Instagram Graph API publishing flow, carousel queue/state, static public assets |
-| **Backend and full stack** | Spring Boot, Java, REST, JWT, JPA/Hibernate, PostgreSQL, React, Vite, Tailwind, Docker Compose, nginx |
-| **Quality and operations** | unittest, pytest-style layouts, Jest/Karma references, health JSON, workflow summaries, logs, metrics, dashboards, failure analysis |
-| **Architecture and documentation** | ADR-style thinking, BDD, API contracts, runbooks, model/deployment POCs, READMEs, Markdown design records |
-
-This table describes **public repository evidence**. It complements—not replaces—the professional experience and enterprise technologies listed in my resume, including Angular platform ownership, design systems, WCAG 2.1, PrimeNG, ag-Grid, OpenShift, Kubernetes, Jenkins, SonarQube, Splunk, and enterprise governance.
+The goal is not to teach one framework. It is to help engineers **understand systems, question generated code, and prove that a solution works**.
 
 ## How I work
 
-I prefer reusable platforms over repeated local solutions, explicit architecture decisions over tribal knowledge, and measurable guardrails over late-stage surprises. I also document limitations: a model POC is not production serving, a live-provider test is not a deterministic unit test, and an LLM-generated forecast is not a validated trading strategy.
+I prefer reusable platforms over repeated local solutions, explicit architecture decisions over tribal knowledge, and measurable guardrails over late-stage surprises.
+
+I document limitations as carefully as successes: a model POC is not production serving, a live-provider test is not a deterministic unit test, and an LLM-generated answer is not automatically a verified result.
+
+## Background
+
+I have **16+ years in software engineering**, including **8+ years owning a centralized UI platform and design system** for a global Credit Risk organization.
+
+My public repositories are an evidence trail for the way I work: understand the problem, design the boundary, automate the repeatable parts, verify the outcome, and teach what was learned.
+
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prafull-kherde)
