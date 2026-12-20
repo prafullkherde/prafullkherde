@@ -22,7 +22,7 @@ I built a reusable deployment and verification harness for running an open-weigh
 
 **What is working:**
 
-- [67 local automated tests passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/40680827217), covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability.
+- 67 local automated tests passed during implementation validation, covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability; see the [implementation PR](https://github.com/prafullkherde/any-model-deploy-run/pull/12).
 - [Live Vast deployment passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): the model deployed, the REST/smoke checks passed, and the GPU was cleaned up automatically.
 - [Verified coding task passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): Devstral Small 2 fixed the disposable toy repository in one attempt, with deterministic test verification.
 - [Implementation and deployment plan](https://github.com/prafullkherde/any-model-deploy-run/pull/12) documents the reusable architecture, acceptance gates, limitations, and deployment approach.
