@@ -20,7 +20,7 @@ I built a reusable deployment and verification harness for running an open-weigh
 
 **Deployed model:** [Devstral Small 2 24B](https://ollama.com/library/devstral-small-2:24b), served through Ollama and used through the reusable model registry. The working path includes local macOS execution, ephemeral Vast GPU deployment over SSH, health and smoke checks, verified coding tasks, artifact collection, and guaranteed instance teardown.
 
-**What is working:**
+**Working:**
 
 - 67 local automated tests passed during implementation validation, covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability; see the [implementation PR](https://github.com/prafullkherde/any-model-deploy-run/pull/12).
 - [Live Vast deployment passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): the model deployed, the REST/smoke checks passed, and the GPU was cleaned up automatically.
@@ -36,7 +36,7 @@ I built a reusable deployment and verification harness for running an open-weigh
 - draft documentation, examples, scripts, and technical explanations;
 - answer ordinary instruction and chat prompts through the REST endpoint.
 
-This is a deployed and verified open-weight model workflow, not a claim that I trained the underlying model. The project demonstrates the engineering around model selection, deployment, integration, verification, and safe cleanup.
+The project demonstrates the engineering around model selection, deployment, integration, verification, and safe cleanup.
 
 Proof: [any-model-deploy-run](https://github.com/prafullkherde/any-model-deploy-run)
 
