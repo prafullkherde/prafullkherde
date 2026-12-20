@@ -83,6 +83,10 @@ The cards below provide a quick view of contribution activity, including commits
   <img src="https://github-readme-streak-stats.demolab.com/?user=prafullkherde&theme=default" alt="GitHub contribution streak" height="180"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prafullkherde&layout=compact&theme=default&langs_count=8" alt="Top programming languages" />
+</p>
+
 **Explore the underlying activity:** [pull requests](https://github.com/pulls?q=is%3Apr+author%3Aprafullkherde), [repositories](https://github.com/prafullkherde?tab=repositories), and [contribution graph](https://github.com/prafullkherde).
 
 ## Connect
