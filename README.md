@@ -21,6 +21,10 @@ My core is the **UI layer**: platform architecture, design systems, frontend bou
 
 Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker)
 
+I built a reusable deployment and verification harness for running an open-weight coding LLM locally or on rented Vast GPUs, with REST access, Aider integration, deterministic tests, and automatic cleanup. It supports model selection through a reusable registry, local macOS execution, ephemeral Vast GPU deployment over SSH, health/smoke checks, verified coding tasks, artifact collection, and guaranteed instance teardown.
+
+Proof: [any-model-deploy-run](https://github.com/prafullkherde/any-model-deploy-run)
+
 ### UI platforms and design systems
 
 - Reusable UI platforms, component boundaries, API contracts, and design-system governance
