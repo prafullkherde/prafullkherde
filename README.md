@@ -74,6 +74,17 @@ I have **16+ years in software engineering**, including **8+ years owning a cent
 
 My public repositories are an evidence trail for the way I work: understand the problem, design the boundary, automate the repeatable parts, verify the outcome, and teach what was learned.
 
+## GitHub Contributions
+
+The cards below provide a quick view of contribution activity, including commits, pull requests, reviews, and other public GitHub signals. The links remain the source of truth if a third-party card is temporarily unavailable.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prafullkherde&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&theme=default" alt="GitHub contribution statistics" height="180"/>
+  <img src="https://github-readme-streak-stats.demolab.com/?user=prafullkherde&theme=default" alt="GitHub contribution streak" height="180"/>
+</p>
+
+**Explore the underlying activity:** [pull requests](https://github.com/pulls?q=is%3Apr+author%3Aprafullkherde), [repositories](https://github.com/prafullkherde?tab=repositories), and [contribution graph](https://github.com/prafullkherde).
+
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prafull-kherde)
