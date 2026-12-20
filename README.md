@@ -14,16 +14,38 @@ My core is the **UI layer**: platform architecture, design systems, frontend bou
 
 ### AI-enabled systems and automation
 
+#### Reusable coding LLM deployment and verification
+
+I built a reusable deployment and verification harness for running an open-weight coding LLM locally or on rented Vast GPUs, with REST access, Aider integration, deterministic tests, and automatic cleanup.
+
+**Deployed model:** [Devstral Small 2 24B](https://ollama.com/library/devstral-small-2:24b), served through Ollama and used through the reusable model registry. The working path includes local macOS execution, ephemeral Vast GPU deployment over SSH, health and smoke checks, verified coding tasks, artifact collection, and guaranteed instance teardown.
+
+**What is working:**
+
+- 67 local automated tests passed during implementation validation, covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability; see the [implementation PR](https://github.com/prafullkherde/any-model-deploy-run/pull/12).
+- [Live Vast deployment passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): the model deployed, the REST/smoke checks passed, and the GPU was cleaned up automatically.
+- [Verified coding task passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): Devstral Small 2 fixed the disposable toy repository in one attempt, with deterministic test verification.
+- [Implementation and deployment plan](https://github.com/prafullkherde/any-model-deploy-run/pull/12) documents the reusable architecture, acceptance gates, limitations, and deployment approach.
+
+**What this LLM can help with:**
+
+- explain code, APIs, errors, and unfamiliar repositories;
+- generate or improve tests and small implementation changes;
+- debug failing tests and propose focused fixes;
+- refactor code within an explicitly controlled file scope;
+- draft documentation, examples, scripts, and technical explanations;
+- answer ordinary instruction and chat prompts through the REST endpoint.
+
+This is a deployed and verified open-weight model workflow, not a claim that I trained the underlying model. The project demonstrates the engineering around model selection, deployment, integration, verification, and safe cleanup.
+
+Proof: [any-model-deploy-run](https://github.com/prafullkherde/any-model-deploy-run)
+
 - Workflows that fetch, analyze, classify, test, publish, and persist state
 - Agent workflows with explicit roles, evaluation, regression tests, and failure visibility
 - Disposable infrastructure for model deployment, experiments, telemetry, and cleanup
 - GitHub Actions that turn manual engineering work into observable, repeatable pipelines
 
 Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker)
-
-I built a reusable deployment and verification harness for running an open-weight coding LLM locally or on rented Vast GPUs, with REST access, Aider integration, deterministic tests, and automatic cleanup. It supports model selection through a reusable registry, local macOS execution, ephemeral Vast GPU deployment over SSH, health/smoke checks, verified coding tasks, artifact collection, and guaranteed instance teardown.
-
-Proof: [any-model-deploy-run](https://github.com/prafullkherde/any-model-deploy-run)
 
 ### UI platforms and design systems
 
