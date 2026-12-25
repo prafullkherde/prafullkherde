@@ -1,14 +1,14 @@
 # Hi, I'm Prafull Kherde 👋
 
-**Systems Engineer · AI-Enabled Automation · UI Platforms · Technical Educator**
+**Solution Architect · Frontend Platforms & Design Systems · AI-Enabled Full-Stack Engineering**
 
 I turn everyday engineering pain into **repeatable platforms, documented systems, and automated delivery pipelines**.
 
-My core is the **UI layer**: platform architecture, design systems, frontend boundaries, accessibility, and developer experience. I am intentionally language-agnostic beyond that layer. With AI accelerating implementation across every stack, I focus on the harder and more durable work: **understanding the problem, choosing the right boundary, verifying the result, and making the solution repeatable**.
+My core is the **UI platform layer**: frontend architecture, design systems, component governance, accessibility, and developer experience. I also build AI-enabled systems across Python, Java, APIs, automation, deployment, and verification. With AI accelerating implementation across every stack, I focus on the harder and more durable work: **understanding the problem, choosing the right boundary, verifying the result, and making the solution repeatable**.
 
 > **AI can generate code. I build the systems, guardrails, tests, and explanations that make generated solutions trustworthy.**
 
-📍 Pune, India · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
+📍 Pune, India · [Portfolio](https://prafullkherde.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
 
 ## What I build
 
@@ -22,10 +22,8 @@ I built a reusable deployment and verification harness for running an open-weigh
 
 **Working:**
 
-- 67 local automated tests passed during implementation validation, covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability; see the [implementation PR](https://github.com/prafullkherde/any-model-deploy-run/pull/12).
-- [Live Vast deployment passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): the model deployed, the REST/smoke checks passed, and the GPU was cleaned up automatically.
-- [Verified coding task passed](https://github.com/prafullkherde/any-model-deploy-run/actions/runs/50640127527): Devstral Small 2 fixed the disposable toy repository in one attempt, with deterministic test verification.
-- [Implementation and deployment plan](https://github.com/prafullkherde/any-model-deploy-run/pull/12) documents the reusable architecture, acceptance gates, limitations, and deployment approach.
+- 67 local automated tests passed during implementation validation, covering model configuration, REST smoke handling, Aider execution, task validation, retries, file-scope enforcement, Vast lifecycle handling, failure cleanup, and portability.
+- The sanitized [AI engineering case study](https://github.com/prafullkherde/architecture-portfolio/blob/main/ai-engineering/llm-deployment.md) documents the reusable architecture, acceptance gates, limitations, and deployment approach.
 
 **What this LLM can help with:**
 
@@ -38,14 +36,15 @@ I built a reusable deployment and verification harness for running an open-weigh
 
 The project demonstrates the engineering around model selection, deployment, integration, verification, and safe cleanup.
 
-Proof: [any-model-deploy-run](https://github.com/prafullkherde/any-model-deploy-run)
+The implementation repository is intentionally private when it contains operational configuration.
+The public proof is maintained in the [sanitized architecture case study](https://github.com/prafullkherde/architecture-portfolio/blob/main/ai-engineering/llm-deployment.md).
 
 - Workflows that fetch, analyze, classify, test, publish, and persist state
 - Agent workflows with explicit roles, evaluation, regression tests, and failure visibility
 - Disposable infrastructure for model deployment, experiments, telemetry, and cleanup
 - GitHub Actions that turn manual engineering work into observable, repeatable pipelines
 
-Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [GPU deployment runner](https://github.com/prafullkherde/gpu-deploy-run), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker)
+Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-git-hub-action), [repository trend tracker](https://github.com/prafullkherde/git-popular-repo-tracker), and the [sanitized architecture case studies](https://github.com/prafullkherde/architecture-portfolio)
 
 ### UI platforms and design systems
 
@@ -54,6 +53,13 @@ Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-g
 - Angular, TypeScript, React, accessibility, and frontend developer experience
 
 Proof: [login component blueprint](https://github.com/prafullkherde/login-comp), [Angular examples](https://github.com/prafullkherde/angular-example), [code examples](https://github.com/prafullkherde/code-examples)
+
+### Architecture case studies
+
+The [`architecture-portfolio`](https://github.com/prafullkherde/architecture-portfolio) repository is the
+sanitized public evidence layer for architecture decisions, system boundaries, trade-offs, delivery
+workflows, and verification. Private customer and infrastructure repositories are intentionally not
+required to understand the capability claims made here.
 
 ### Verification and operational clarity
 
