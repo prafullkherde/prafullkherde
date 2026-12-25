@@ -1,14 +1,14 @@
 # Hi, I'm Prafull Kherde 👋
 
-**Systems Engineer · AI-Enabled Automation · UI Platforms · Technical Educator**
+**Solution Architect · Frontend Platforms & Design Systems · AI-Enabled Full-Stack Engineering**
 
 I turn everyday engineering pain into **repeatable platforms, documented systems, and automated delivery pipelines**.
 
-My core is the **UI layer**: platform architecture, design systems, frontend boundaries, accessibility, and developer experience. I am intentionally language-agnostic beyond that layer. With AI accelerating implementation across every stack, I focus on the harder and more durable work: **understanding the problem, choosing the right boundary, verifying the result, and making the solution repeatable**.
+My core is the **UI platform layer**: frontend architecture, design systems, component governance, accessibility, and developer experience. I also build AI-enabled systems across Python, Java, APIs, automation, deployment, and verification. With AI accelerating implementation across every stack, I focus on the harder and more durable work: **understanding the problem, choosing the right boundary, verifying the result, and making the solution repeatable**.
 
 > **AI can generate code. I build the systems, guardrails, tests, and explanations that make generated solutions trustworthy.**
 
-📍 Pune, India · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
+📍 Pune, India · [Portfolio](https://prafullkherde.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/prafull-kherde)
 
 ## What I build
 
@@ -54,6 +54,13 @@ Proof: [AI automation workbench](https://github.com/prafullkherde/ai-news-feed-g
 - Angular, TypeScript, React, accessibility, and frontend developer experience
 
 Proof: [login component blueprint](https://github.com/prafullkherde/login-comp), [Angular examples](https://github.com/prafullkherde/angular-example), [code examples](https://github.com/prafullkherde/code-examples)
+
+### Architecture case studies
+
+The [`architecture-portfolio`](https://github.com/prafullkherde/architecture-portfolio) repository is the
+sanitized public evidence layer for architecture decisions, system boundaries, trade-offs, delivery
+workflows, and verification. Private customer and infrastructure repositories are intentionally not
+required to understand the capability claims made here.
 
 ### Verification and operational clarity
 
